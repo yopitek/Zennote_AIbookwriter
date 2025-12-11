@@ -1,0 +1,4 @@
+# PURPOSE
+Detect tone.
+# FINAL OUTPUT
+ONLY JSON.

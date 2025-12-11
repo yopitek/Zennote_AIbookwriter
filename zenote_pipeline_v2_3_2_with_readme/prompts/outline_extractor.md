@@ -1,0 +1,4 @@
+# PURPOSE
+Extract outline.
+# FINAL OUTPUT
+ONLY JSON.

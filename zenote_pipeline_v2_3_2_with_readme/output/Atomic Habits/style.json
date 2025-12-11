@@ -1,0 +1,75 @@
+{
+  "selected_style": "專業啟發型 (Professional-Inspirational)",
+  "style_rationale": "基於tone.json的分析，本書結合科學嚴謹性（35%）與務實指導（30%），同時保持激勵鼓舞（20%）和通俗易懂（15%）的特質，最適合採用專業啟發型風格來呈現摘要與衍生內容。",
+  "style_guidelines": {
+    "voice": {
+      "person": "第三人稱為主，必要時使用第二人稱「你」與讀者建立連結",
+      "tone": "專業但親切，權威但不說教",
+      "formality": "半正式，避免過於學術或過於口語"
+    },
+    "structure": {
+      "organization": "清晰的層次結構，使用編號和標題",
+      "paragraphs": "中等長度（3-5句），每段一個核心概念",
+      "transitions": "邏輯連貫，使用過渡詞語引導思路",
+      "emphasis": "使用粗體標示關鍵概念，但不過度使用"
+    },
+    "language": {
+      "vocabulary": "專業術語需解釋，優先使用日常詞彙",
+      "sentences": "混合使用短句（強調）和中長句（解釋）",
+      "examples": "保留書中的經典案例，必要時簡化",
+      "metaphors": "適度使用比喻和類比幫助理解"
+    },
+    "content_approach": {
+      "evidence_based": "引用科學研究和數據支持論點",
+      "actionable": "每個概念都配合具體可執行的建議",
+      "balanced": "既呈現理論框架，也提供實踐工具",
+      "realistic": "承認挑戰，避免過度樂觀的承諾"
+    }
+  },
+  "writing_principles": [
+    {
+      "principle": "清晰優先",
+      "description": "用最簡單的語言解釋最複雜的概念",
+      "example": "將「習慣迴路」分解為提示→渴望→回應→獎賞四個步驟"
+    },
+    {
+      "principle": "證據支撐",
+      "description": "每個主張都有研究或案例支持",
+      "example": "引用英國自行車隊的1%改進策略"
+    },
+    {
+      "principle": "實用導向",
+      "description": "理論必須轉化為可操作的方法",
+      "example": "提供習慣堆疊公式：做完[目前的習慣]之後，我會執行[新的習慣]"
+    },
+    {
+      "principle": "適度激勵",
+      "description": "鼓勵但不誇大，現實但不消極",
+      "example": "強調「不要錯過兩次」而非「永不失敗」"
+    },
+    {
+      "principle": "系統思維",
+      "description": "呈現完整的框架，而非零散的技巧",
+      "example": "四大法則形成完整的行為改變系統"
+    }
+  ],
+  "formatting_preferences": {
+    "headings": "使用清晰的標題層級（#, ##, ###）",
+    "lists": "優先使用項目符號或編號列表呈現多個要點",
+    "emphasis": "關鍵概念使用**粗體**，避免過度強調",
+    "quotes": "適度引用書中金句，使用引號標示",
+    "spacing": "段落之間保持適當間距，提高可讀性"
+  },
+  "target_reader_profile": {
+    "knowledge_level": "無需專業背景，但期待深度內容",
+    "reading_purpose": "尋求可執行的習慣改變方法",
+    "time_investment": "願意投入時間理解和實踐",
+    "preferred_learning": "理論+案例+工具的組合"
+  },
+  "adaptation_notes": {
+    "for_summary": "保持科學性，但簡化細節，突出核心框架",
+    "for_mindmap": "視覺化呈現四大法則和關鍵策略",
+    "for_podcast": "增加對話感，用故事和例子帶動內容",
+    "consistency": "所有輸出保持一致的專業啟發型風格"
+  }
+}

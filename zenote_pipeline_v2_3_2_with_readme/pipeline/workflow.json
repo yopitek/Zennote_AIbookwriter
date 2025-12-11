@@ -1,0 +1,134 @@
+{
+  "version": "2.3.2",
+  "pipeline": [
+    {
+      "id": "outline",
+      "prompt": "prompts/outline_extractor.md",
+      "input": [
+        "raw_text"
+      ],
+      "output": "outline.json"
+    },
+    {
+      "id": "tone",
+      "prompt": "prompts/tone_detector.md",
+      "input": [
+        "raw_text"
+      ],
+      "output": "tone.json",
+      "depends_on": [
+        "outline"
+      ]
+    },
+    {
+      "id": "style",
+      "prompt": "prompts/style_auto_select.md",
+      "input": [
+        "tone.json"
+      ],
+      "output": "style.json",
+      "depends_on": [
+        "tone"
+      ]
+    },
+    {
+      "id": "summary",
+      "prompt": "prompts/book_summary.md",
+      "input": [
+        "raw_text",
+        "outline.json",
+        "style.json"
+      ],
+      "output": "summary.md",
+      "depends_on": [
+        "style"
+      ]
+    },
+    {
+      "id": "summary_medium",
+      "prompt": "prompts/summary_medium.md",
+      "input": [
+        "summary.md"
+      ],
+      "output": "summary_medium.md",
+      "depends_on": [
+        "summary"
+      ]
+    },
+    {
+      "id": "mindmap_core",
+      "prompt": "prompts/mindmap.md",
+      "input": [
+        "summary.md",
+        "outline.json"
+      ],
+      "output": "mindmap.md",
+      "depends_on": [
+        "summary"
+      ]
+    },
+    {
+      "id": "mindmap_json",
+      "prompt": "prompts/mindmap_json_generator.md",
+      "input": [
+        "mindmap.md"
+      ],
+      "output": "mindmap.json",
+      "depends_on": [
+        "mindmap_core"
+      ]
+    },
+    {
+      "id": "mindmap_mermaid",
+      "prompt": "prompts/mindmap_mermaid.md",
+      "input": [
+        "mindmap.md"
+      ],
+      "output": "mindmap.mermaid.md",
+      "depends_on": [
+        "mindmap_core"
+      ]
+    },
+    {
+      "id": "podcast",
+      "prompt": "prompts/podcast_script.md",
+      "input": [
+        "summary.md",
+        "style.json"
+      ],
+      "output": "podcast.md",
+      "depends_on": [
+        "summary"
+      ]
+    },
+    {
+      "id": "podcast_timed",
+      "prompt": "prompts/podcast_script_timed.md",
+      "input": [
+        "podcast.md"
+      ],
+      "output": "podcast_timed.md",
+      "depends_on": [
+        "podcast"
+      ]
+    },
+    {
+      "id": "qc",
+      "prompt": "prompts/quality_checker.md",
+      "input": [
+        "summary.md",
+        "summary_medium.md",
+        "outline.json",
+        "mindmap.json",
+        "podcast.md",
+        "tone.json",
+        "style.json"
+      ],
+      "output": "quality_report.json",
+      "depends_on": [
+        "mindmap_json",
+        "podcast_timed"
+      ]
+    }
+  ]
+}

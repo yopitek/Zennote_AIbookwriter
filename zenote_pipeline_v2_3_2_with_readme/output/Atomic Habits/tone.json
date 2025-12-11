@@ -1,0 +1,85 @@
+{
+  "overall_tone": "實用啟發型 (Practical and Inspirational)",
+  "tone_analysis": {
+    "primary_tones": [
+      {
+        "tone": "科學實證",
+        "description": "大量引用心理學、神經科學、行為經濟學研究",
+        "evidence": "引用具體研究案例、科學家名字、實驗數據",
+        "weight": 35
+      },
+      {
+        "tone": "務實指導",
+        "description": "提供具體可操作的方法和策略",
+        "evidence": "習慣堆疊公式、兩分鐘法則、具體範例",
+        "weight": 30
+      },
+      {
+        "tone": "激勵鼓舞",
+        "description": "透過成功案例激勵讀者改變",
+        "evidence": "英國自行車隊、成功人士故事",
+        "weight": 20
+      },
+      {
+        "tone": "通俗易懂",
+        "description": "將複雜概念轉化為簡單易懂的語言",
+        "evidence": "使用日常生活例子、比喻、故事",
+        "weight": 15
+      }
+    ],
+    "emotional_register": {
+      "empathy": "高度同理讀者的掙扎與挑戰",
+      "encouragement": "強調小改變的力量，避免讓讀者感到壓力",
+      "honesty": "坦誠習慣養成的困難，不誇大承諾",
+      "optimism": "傳達改變是可能的、可達成的信念"
+    },
+    "writing_style": {
+      "sentence_structure": "中等長度，清晰直接",
+      "vocabulary": "專業但不艱澀，平衡學術與大眾語言",
+      "examples": "豐富多樣，涵蓋運動、商業、日常生活",
+      "flow": "邏輯清晰，循序漸進，從理論到實踐"
+    },
+    "persuasion_techniques": [
+      "具體案例佐證",
+      "科學研究支持",
+      "個人故事連結",
+      "實用工具提供",
+      "步驟化指導",
+      "視覺化呈現（公式、框架）"
+    ],
+    "target_audience": {
+      "primary": "希望改善生活習慣的一般大眾",
+      "secondary": "專業人士、企業管理者、教育工作者",
+      "approach": "不預設專業背景，從基礎概念開始建構"
+    }
+  },
+  "tone_characteristics": {
+    "formality": "中等正式 (Semi-formal)",
+    "objectivity": "客觀中帶有溫暖 (Objective with warmth)",
+    "complexity": "複雜概念簡化呈現 (Simplified complexity)",
+    "engagement": "高度互動性 (Highly engaging)",
+    "credibility": "學術研究 + 實務經驗 (Academic + Practical)"
+  },
+  "language_features": {
+    "rhetorical_devices": [
+      "比喻 (飛機航線偏離1度)",
+      "對比 (立即回饋 vs. 延遲回饋)",
+      "排比 (四大法則重複結構)",
+      "案例故事 (英國自行車隊、越戰士兵)",
+      "問答式引導"
+    ],
+    "key_phrases": [
+      "細微改變帶來巨大成就",
+      "不要錯過兩次",
+      "習慣是自我改進的複利",
+      "投票給你想成為的那種人",
+      "讓提示顯而易見"
+    ]
+  },
+  "cultural_context": {
+    "original": "美國文化背景，強調個人成長與自我掌控",
+    "translation": "繁體中文版保持原意，案例多為西方",
+    "universality": "核心概念具跨文化普遍性"
+  },
+  "tone_summary": "本書語調專業但親切，科學嚴謹但不艱澀，理論豐富但強調實用性。作者以同理心理解讀者的困境，用科學證據建立可信度，用具體方法提供解決方案，用成功案例激勵行動。整體呈現出一種「我理解你的困難，這裡有科學支持的方法，讓我們一步步來」的溫暖引導風格。"
+}

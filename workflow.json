@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "id": "summary_short",
+      "prompt": "prompts/summary_short.md",
+      "input": [
+        "summary.md"
+      ],
+      "output": "summary_short.md",
+      "depends_on": [
+        "summary_medium"
+      ]
+    },
+    {
+      "id": "mindmap_mermaid",
+      "prompt": "prompts/mindmap_mermaid.md",
+      "input": [
+        "mindmap.md"
+      ],
+      "output": "mindmap.mermaid.md",
+      "depends_on": []
+    }
+  ]
+}
